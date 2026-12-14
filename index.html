@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#141615">
+  <meta name="description" content="Учебный лендинг о практике PREAX для начинающих разработчиков.">
+  <title>PREAX — от теории к первой задаче</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="analytics-config.js"></script>
+  <script defer src="analytics.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="PREAX — на главную"><img src="icon.svg" width="32" height="32" alt="">PREAX</a>
+      <nav aria-label="Разделы страницы"><a href="#format">Формат</a><a href="#example">Задача</a><a href="#apply">Заявка</a></nav>
+      <span class="lab-label">Учебный проект</span>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow"><span class="line"></span> Практика для начинающих разработчиков</p>
+          <h1>От теории<br>к первой <em>задаче.</em></h1>
+          <p class="hero-copy">Знаешь основы разработки, но пока нечего показать в портфолио? PREAX — платформа, где начинающие IT-специалисты решают практические задачи, разбирают код и получают обратную связь.</p>
+          <div class="actions"><a class="button primary" href="#example">Посмотреть пример</a><a class="button secondary" href="#apply">Оставить учебную заявку</a></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-caption"><span>РАБОЧЕЕ ПРОСТРАНСТВО</span><span class="art-plus">+</span></div>
+          <div class="ticket">
+            <div class="ticket-head"><span class="ticket-icon">&lt;/&gt;</span><span class="ticket-label">ПРИМЕР • FRONTEND</span></div>
+            <p class="ticket-title">Каталог курсов</p>
+            <div class="ticket-row"><b></b> Разобрать требования</div>
+            <div class="ticket-row"><b></b> Реализовать фильтр</div>
+            <div class="ticket-row dim"><b></b> Отправить код на ревью</div>
+          </div>
+          <div class="art-footer"><span>Задача / Решение / Ревью</span><span>PREAX</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="format" id="format" aria-labelledby="format-title">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow"><span class="line"></span> Формат практики</p><h2 id="format-title">Как устроена практика</h2></div>
+        <ol class="steps">
+          <li><span class="step-icon" aria-hidden="true">⌘</span><h3>Разобраться в задаче</h3><p>Изучаешь требования и определяешь, что должно работать в готовом решении.</p></li>
+          <li><span class="step-icon" aria-hidden="true">&lt;/&gt;</span><h3>Написать решение</h3><p>Пишешь код, проверяешь пограничные случаи и готовишь решение к проверке.</p></li>
+          <li><span class="step-icon" aria-hidden="true">✓</span><h3>Разобрать обратную связь</h3><p>Сравниваешь подходы, дорабатываешь код и оформляешь результат как кейс для портфолио.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="example" id="example" aria-labelledby="example-title">
+      <div class="wrap example-grid">
+        <div class="section-head"><p class="eyebrow"><span class="line"></span> Пример задания</p><h2 id="example-title">Сделать фильтр<br>в каталоге курсов</h2><p>Представь, что каталог уже есть, но пользователю трудно найти подходящий курс. Добавь фильтры, чтобы быстрее сузить список.</p></div>
+        <div class="example-card">
+          <div class="tags"><span>Frontend</span><span>Начальный уровень</span></div>
+          <details id="task-details">
+            <summary><span>Открыть условия задачи</span><span class="expand" aria-hidden="true"></span></summary>
+            <div class="detail-body">
+              <p>На входе — список курсов с названием, темой и уровнем сложности. Можно использовать локальный массив данных.</p>
+              <ul>
+                <li>Добавь фильтры по теме и уровню. При выборе двух фильтров применяй их одновременно.</li>
+                <li>Покажи понятное сообщение, если ни один курс не подходит.</li>
+                <li>Добавь кнопку сброса. Она должна вернуть весь список.</li>
+              </ul>
+              <p><strong>Что показать в портфолио:</strong> ссылку на код, короткое описание решения и два скриншота — со списком и без результатов.</p>
+            </div>
+          </details>
+          <p class="muted note">Иллюстративный пример для лабораторной, не задание платформы.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="apply" id="apply" aria-labelledby="apply-title">
+      <div class="wrap apply-grid">
+        <div class="section-head"><p class="eyebrow"><span class="line"></span> Пробный старт</p><h2 id="apply-title">Оставь учебную заявку</h2><p>Выбери направление и свой уровень. Форма демонстрирует один из сценариев веб-аналитики: от интереса к подтверждению заявки.</p><p class="disclaimer"><strong>Это не регистрация на PREAX.</strong> Контакты не нужны, тестовая заявка сохраняется только в этом браузере. Для реального участия перейди на <a href="https://preax.ru/" rel="external">официальный сайт PREAX</a>.</p></div>
+        <div class="form-panel">
+          <form id="lead-form">
+            <div class="field"><label for="track">Интересующее направление</label><select required name="track" id="track"><option value="">Выбери направление</option><option value="frontend">Frontend</option><option value="backend">Backend</option><option value="undecided">Пока не определился</option></select></div>
+            <div class="field"><label for="level">Текущий уровень</label><select required name="level" id="level"><option value="">Выбери уровень</option><option value="basics">Знаю основы</option><option value="projects">Уже есть учебные проекты</option><option value="junior">Работаю или стажируюсь</option></select></div>
+            <button type="submit" class="button primary">Отправить учебную заявку</button>
+            <p id="form-error" class="form-error" role="alert" hidden></p>
+          </form>
+          <div id="confirmation" class="confirmation" hidden>
+            <span class="check" aria-hidden="true">✓</span>
+            <h3 id="confirmation-title" tabindex="-1">Учебная заявка сохранена</h3>
+            <p id="confirmation-text"></p>
+            <p>Она не отправлена в PREAX. Ты можешь очистить тестовую заявку и повторно пройти сценарий.</p>
+            <button id="restart" class="button secondary" type="button">Очистить и начать заново</button>
+          </div>
+          <noscript><p>Чтобы пройти тестовый сценарий, включи JavaScript.</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner"><span class="brand"><img src="icon.svg" width="28" height="28" alt="">PREAX</span><span>Учебная работа по веб-аналитике · Неофициальный сайт</span><button type="button" class="privacy-button" id="analytics-settings" hidden>Настройки аналитики</button></div>
+  </footer>
+  <dialog id="analytics-dialog" aria-labelledby="analytics-title">
+    <h2 id="analytics-title">Аналитика лендинга</h2>
+    <p>Если разрешить, Яндекс Метрика, Google Analytics и VK Пиксель будут получать данные о визите и событиях на странице. Выбранные значения формы в счётчики не отправляются. Лендинг работает и без аналитики.</p>
+    <form method="dialog" class="actions">
+      <button class="button secondary" value="deny" autofocus>Не разрешать</button>
+      <button class="button primary" value="allow">Разрешить аналитику</button>
+    </form>
+  </dialog>
+</body>
+</html>
